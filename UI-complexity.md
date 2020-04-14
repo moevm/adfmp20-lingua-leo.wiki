@@ -21,7 +21,7 @@
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-![](https://github.com/moevm/adfmp20-lingua-leo.wiki.git/docs/app/1.png)
+![](https://github.com/moevm/adfmp20-lingua-leo.wiki.git/raw/master/docs/app/1.png)
 Рис. 1
 
 2. **Добавление слов в словарь с помощью камеры**

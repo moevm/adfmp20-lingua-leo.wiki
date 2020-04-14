@@ -158,10 +158,12 @@
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
 
-![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/2.png)
-![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/2.png)
-![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/2.png)
-![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/2.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/6.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/7.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/8.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/9.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/10.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/11.png)
 
 Рис. 6-11
 
@@ -174,6 +176,12 @@
 | Клик | Дв. клик | Долгое нажатие | Свайп | Выбор | Ввод текста | Ожидание | Физ. кнопки | Всего |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | 5 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 6 |
+
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/12.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/13.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/14.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/15.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/16.png)
 
 Рис. 12-16
 

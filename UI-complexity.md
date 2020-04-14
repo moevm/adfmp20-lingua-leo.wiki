@@ -21,7 +21,8 @@
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-![](https://github.com/moevm/adfmp20-lingua-leo.wiki.git/raw/master/docs/app/1.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/app/1.png)
+
 Рис. 1
 
 2. **Добавление слов в словарь с помощью камеры**
@@ -29,6 +30,11 @@
 | Клик | Дв. клик | Долгое нажатие | Свайп | Выбор | Ввод текста | Ожидание | Физ. кнопки | Всего |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | 4 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 5 |
+
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/app/2.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/app/3.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/app/4.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/app/5.png)
 
 Рис. 2-5
 
@@ -38,6 +44,10 @@
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | 4 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 6 |
 
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/app/6.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/app/7.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/app/8.png)
+
 Рис. 6-8
 
 4. **Удаление слова из словаря**
@@ -45,6 +55,10 @@
 | Клик | Дв. клик | Долгое нажатие | Свайп | Выбор | Ввод текста | Ожидание | Физ. кнопки | Всего |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
+
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/app/9.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/app/10.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/app/11.png)
 
 Рис. 9-11
 
@@ -54,6 +68,10 @@
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
 
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/app/12.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/app/13.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/app/14.png)
+
 Рис. 12-14
 
 6. **Изменение перевода слова**
@@ -61,6 +79,10 @@
 | Клик | Дв. клик | Долгое нажатие | Свайп | Выбор | Ввод текста | Ожидание | Физ. кнопки | Всего |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
+
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/app/15.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/app/16.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/app/17.png)
 
 Рис. 15-17
 
@@ -70,6 +92,9 @@
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | 2 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 4 |
 
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/app/18.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/app/19.png)
+
 Рис. 18-19
 
 8. **Установка режима автоматического выбора перевода**
@@ -77,6 +102,9 @@
 | Клик | Дв. клик | Долгое нажатие | Свайп | Выбор | Ввод текста | Ожидание | Физ. кнопки | Всего |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
+
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/app/20.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/app/21.png)
 
 Рис. 20-21
 
@@ -103,6 +131,9 @@
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/1.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/2.png)
+
 Рис. 1-2
 
 2. **Добавление слов в словарь с помощью камеры**
@@ -115,6 +146,10 @@
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | 3 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 4 |
 
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/3.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/4.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/5.png)
+
 Рис. 3-5
 
 4. **Удаление слова из словаря**
@@ -122,6 +157,11 @@
 | Клик | Дв. клик | Долгое нажатие | Свайп | Выбор | Ввод текста | Ожидание | Физ. кнопки | Всего |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
+
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/2.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/2.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/2.png)
+![](https://github.com/moevm/adfmp20-lingua-leo/wiki/docs/lingualeo/2.png)
 
 Рис. 6-11
 
